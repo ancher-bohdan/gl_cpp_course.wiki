@@ -25,7 +25,7 @@ _``GDB-frontend``_
 
 _flags_
 * -p attach to linux process
-* --core=<corefile>
+* --core=corefile
 
 _Operations_
 
