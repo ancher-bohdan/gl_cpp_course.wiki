@@ -27,6 +27,8 @@ _flags_
 * -p attach to linux process
 * --core=<corefile>
 
+_Operations_
+
 * Conditional break: condition <break_number> n==0
 * watch - set some variable on control
 * tread - operation with thread
