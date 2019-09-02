@@ -24,8 +24,8 @@ _``GDB-frontend``_
 **GDB**
 
 flags
--p attach to linux process
+* -p attach to linux process
 
-Conditional break: condition <break_number> n==0
-watch - set some variable on control
-tread - operation with thread
+* Conditional break: condition <break_number> n==0
+* watch - set some variable on control
+* tread - operation with thread
