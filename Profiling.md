@@ -11,8 +11,8 @@ kcachegrind
 
 **UBSan**
 
-gcc flag
-    -fsanitize=undefined|thread
+_gcc flag_
+* -fsanitize=undefined|thread
 
 
 **Debugger**
@@ -23,8 +23,9 @@ _``GDB-frontend``_
 
 **GDB**
 
-flags
+_flags_
 * -p attach to linux process
+* --core=<corefile>
 
 * Conditional break: condition <break_number> n==0
 * watch - set some variable on control
